@@ -6,25 +6,25 @@
     "last_signal": null
   },
   "EURUSD": {
-    "last_signal": null
+    "last_signal": "sell"
   },
   "EURGBP": {
-    "last_signal": null
+    "last_signal": "sell"
   },
   "GBPUSD": {
-    "last_signal": null
+    "last_signal": "sell"
   },
   "USDJPY": {
-    "last_signal": null
+    "last_signal": "sell"
   },
   "EURJPY": {
-    "last_signal": null
+    "last_signal": "sell"
   },
   "GBPJPY": {
-    "last_signal": null
+    "last_signal": "sell"
   },
   "USDCAD": {
-    "last_signal": null
+    "last_signal": "buy"
   },
   "XAUUSD": {
     "last_signal": "buy"
