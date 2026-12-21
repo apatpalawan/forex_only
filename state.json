@@ -21,7 +21,7 @@
     "last_signal": null
   },
   "GBPJPY": {
-    "last_signal": null
+    "last_signal": "buy"
   },
   "USDCAD": {
     "last_signal": null
@@ -30,6 +30,6 @@
     "last_signal": null
   },
   "USDCHF": {
-    "last_signal": null
+    "last_signal": "sell"
   }
 }
