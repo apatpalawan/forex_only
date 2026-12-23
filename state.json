@@ -1,6 +1,6 @@
 {
   "AUDUSD": {
-    "last_signal": null
+    "last_signal": "buy"
   },
   "NZDUSD": {
     "last_signal": null
@@ -24,7 +24,7 @@
     "last_signal": null
   },
   "USDCAD": {
-    "last_signal": null
+    "last_signal": "sell"
   },
   "XAUUSD": {
     "last_signal": null
